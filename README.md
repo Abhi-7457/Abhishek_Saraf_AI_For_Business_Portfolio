@@ -22,4 +22,4 @@ I used generative AI as a learning assistant during the course. It helped me und
 7. **Project 7 — Chapter 16: Natural Language Processing**<br>
 
 ## Link to the Project Notebooks<br>
-[View all seven projects on Google]((https://drive.google.com/drive/folders/1KTQ8gJoHe3zb4hLwEnpZ4_cYh_1dd4y9?usp=drive_link))<br>
+[View all seven projects on Google](https://drive.google.com/drive/folders/1KTQ8gJoHe3zb4hLwEnpZ4_cYh_1dd4y9?usp=drive_link)<br>
